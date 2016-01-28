@@ -16,7 +16,7 @@ Experiencia en Hardware y periféricos. </p>
 <p>Mi objetivo es ser un experto DBA.  
 Otras preferencias profesionales: analista programador el uso de las herramientas más actuales y labores de consultoria.</p>
 
-<p>Especialidad: Gestión de bases de datos SQL Server (MCTS SQL Server 2008) y DBA Oracle.</p>
+<p>Especialidad: Adminiustración SQL Server (MCTS SQL Server 2008) y DBA Oracle.</p>
 
 </body>
 </html>
